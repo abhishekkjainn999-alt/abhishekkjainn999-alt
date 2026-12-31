@@ -1,6 +1,6 @@
 # Hi, I'm Abhishek
 
-ECE undergraduate at GITAM Visakhapatnam, working on machine learning for satellite imagery and signals.
+EEECA undergraduate at GITAM Visakhapatnam, working on machine learning for satellite imagery and signals.
 
 ## Projects
 
